@@ -4,7 +4,7 @@ Get a **free (100% off) exam voucher** for **DP-600**, **DP-700** or **DP-800** 
 
 > ⏰ **Apply by December 10, 2026.** You must take your exam by **December 31, 2026** (the November 30 option has ended). No extensions. Supplies are limited.
 
-[![Apply for Voucher](https://img.shields.io/badge/Apply-100%25%20Voucher-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://aka.ms/dd/cert100)
+[![Apply for Voucher](https://img.shields.io/badge/Apply-100%25%20Voucher-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MzExOTk1OTY0Ng&wt.mc_id=studentamb_626795)
 
 ## ✅ At a Glance
 
@@ -21,7 +21,7 @@ Get a **free (100% off) exam voucher** for **DP-600**, **DP-700** or **DP-800** 
 
 ### Step 1 – Sign in to the Fabric Community
 
-1. Go to the [Microsoft Fabric Community](https://community.fabric.microsoft.com/).
+1. Go to the [Microsoft Fabric Community](https://community.fabric.microsoft.com/?wt.mc_id=studentamb_626795).
 2. Click **Sign In** (top right) and sign in with your **Microsoft account**.
 3. First time? Complete the community onboarding prompts to create your profile. Your **Fabric Community username** is used on the voucher form.
 
@@ -32,7 +32,7 @@ Get a **free (100% off) exam voucher** for **DP-600**, **DP-700** or **DP-800** 
 
 ### Step 3 – Join a study group (recommended)
 
-1. Open [Data Days | Join a Study Group](https://community.fabric.microsoft.com/blog/community_blog/data-days--join-a-study-group/5376272).
+1. Open [Data Days | Join a Study Group](https://community.fabric.microsoft.com/blog/community_blog/data-days--join-a-study-group/5376272?wt.mc_id=studentamb_626795).
 2. Choose your exam tab: **DP-600**, **DP-700** or **DP-800**.
 3. Pick a group (virtual or in person, many languages) and click **Register / Watch** on its sessions.
 
@@ -49,7 +49,7 @@ Complete **both** before applying:
 
 ### Step 5 – Submit the voucher application
 
-1. Open the official form: [aka.ms/dd/cert100](https://aka.ms/dd/cert100) (sign in first).
+1. Open the [official voucher form](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MzExOTk1OTY0Ng&wt.mc_id=studentamb_626795) (sign in first).
 2. Fill in the form:
 
 | Field | What to enter |
@@ -81,4 +81,4 @@ User Group and Microsoft Partner fields are optional.
 - Voucher dates **cannot be extended**.
 - Vouchers arrive by **Fabric Community private message**, never by email.
 
-> Based on the official Data Days voucher form (checked December 7, 2026). Rules may change; always check [aka.ms/dd/cert100](https://aka.ms/dd/cert100) for the latest terms.
+> Based on the official Data Days voucher form (checked December 7, 2026). Rules may change; always check the [official voucher form](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MzExOTk1OTY0Ng&wt.mc_id=studentamb_626795) for the latest terms.
